@@ -1,0 +1,10 @@
+name = "ai-code-confidence"
+main = "src/index.ts"
+compatibility_date = "2026-03-01"
+account_id = "8f59e2385cd866b995fd4a3faf5299af"
+workers_dev = true
+
+# Secrets (set via `wrangler secret put`):
+#   APP_ID:         GitHub App ID
+#   PRIVATE_KEY:    GitHub App RSA private key (PEM format)
+#   WEBHOOK_SECRET: Webhook signature verification secret

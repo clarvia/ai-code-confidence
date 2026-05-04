@@ -1,0 +1,50 @@
+node_modules/
+dist/
+coverage/
+
+# Internal strategy docs — never publish
+SHIP_PLAN.md
+docs/planning/competitive-landscape.md
+docs/planning/governance-platform-spec.md
+docs/planning/plan.md
+docs/planning/product-brief.md
+docs/planning/spec.md
+docs/planning/oss-bot-spec.md
+docs/planning/provenance-signals.md
+docs/planning/decisions/ADR-001-wedge-framing.md
+docs/planning/decisions/ADR-004-target-buyer.md
+docs/planning/decisions/ADR-005-zero-telemetry-v1.md
+docs/planning/decisions/ADR-007-two-wedge-strategy.md
+docs/planning/decisions/ADR-008-open-source-strategy.md
+
+# Wrangler local state and dev secrets
+.wrangler/
+.dev.vars
+.dev.vars.*
+wrangler.toml.local
+
+# Environment files (local secrets)
+.env
+.env.*
+!.env.example
+.envrc
+
+# Credentials and keys (GitHub App private key, generic certs, etc.)
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+.npmrc
+
+# Editor / OS junk
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
